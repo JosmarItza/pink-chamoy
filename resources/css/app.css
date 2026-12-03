@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+  --color-rp: #FFD9E8;
+  --color-mx: #E4007C;
+  --color-mg: #FFC93C;
+  --color-ch: #F25C1F;
+  --color-cr: #FFF8EE;
+  --font-sans: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+}
+
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}

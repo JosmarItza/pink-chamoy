@@ -1,0 +1,552 @@
+{
+  "_AppLayout-0tvxoTDP.js": {
+    "file": "assets/AppLayout-0tvxoTDP.js",
+    "name": "AppLayout",
+    "imports": [
+      "resources/js/app.ts",
+      "_BaseIcon-Bkfwt4yO.js"
+    ]
+  },
+  "_BaseButton-NXBlOcBj.js": {
+    "file": "assets/BaseButton-NXBlOcBj.js",
+    "name": "BaseButton",
+    "imports": [
+      "resources/js/app.ts",
+      "_BaseIcon-Bkfwt4yO.js"
+    ]
+  },
+  "_BaseCard-BAoX0nmJ.js": {
+    "file": "assets/BaseCard-BAoX0nmJ.js",
+    "name": "BaseCard",
+    "imports": [
+      "resources/js/app.ts",
+      "__plugin-vue_export-helper-BDNMzG2s.js"
+    ]
+  },
+  "_BaseIcon-Bkfwt4yO.js": {
+    "file": "assets/BaseIcon-Bkfwt4yO.js",
+    "name": "BaseIcon",
+    "imports": [
+      "resources/js/app.ts"
+    ]
+  },
+  "_BaseInput-BtWxQCTH.js": {
+    "file": "assets/BaseInput-BtWxQCTH.js",
+    "name": "BaseInput",
+    "imports": [
+      "resources/js/app.ts"
+    ]
+  },
+  "_BaseModal-BoTGXG8r.js": {
+    "file": "assets/BaseModal-BoTGXG8r.js",
+    "name": "BaseModal",
+    "imports": [
+      "resources/js/app.ts"
+    ]
+  },
+  "_CategoryTile-BOrSV0VR.js": {
+    "file": "assets/CategoryTile-BOrSV0VR.js",
+    "name": "CategoryTile",
+    "imports": [
+      "resources/js/app.ts",
+      "_BaseIcon-Bkfwt4yO.js"
+    ]
+  },
+  "_ProductCard-DrnHsZu2.js": {
+    "file": "assets/ProductCard-DrnHsZu2.js",
+    "name": "ProductCard",
+    "imports": [
+      "_rolldown-runtime-DK3Fl9T5.js",
+      "resources/js/app.ts",
+      "_BaseIcon-Bkfwt4yO.js"
+    ]
+  },
+  "_ProductModal-DaSbQ5DC.js": {
+    "file": "assets/ProductModal-DaSbQ5DC.js",
+    "name": "ProductModal",
+    "imports": [
+      "_rolldown-runtime-DK3Fl9T5.js",
+      "resources/js/app.ts",
+      "_BaseButton-NXBlOcBj.js",
+      "_BaseModal-BoTGXG8r.js",
+      "_CategoryTile-BOrSV0VR.js"
+    ]
+  },
+  "_TabChamoyadas-BRpONN7j.js": {
+    "file": "assets/TabChamoyadas-BRpONN7j.js",
+    "name": "TabChamoyadas",
+    "imports": [
+      "_rolldown-runtime-DK3Fl9T5.js",
+      "resources/js/app.ts",
+      "_ProductCard-DrnHsZu2.js",
+      "_ProductModal-DaSbQ5DC.js"
+    ]
+  },
+  "_TabFrappes-BtA7jrYC.js": {
+    "file": "assets/TabFrappes-BtA7jrYC.js",
+    "name": "TabFrappes",
+    "imports": [
+      "_rolldown-runtime-DK3Fl9T5.js",
+      "resources/js/app.ts",
+      "_ProductCard-DrnHsZu2.js",
+      "_ProductModal-DaSbQ5DC.js"
+    ]
+  },
+  "_TabRefrescos-BAsDF06e.js": {
+    "file": "assets/TabRefrescos-BAsDF06e.js",
+    "name": "TabRefrescos",
+    "imports": [
+      "_rolldown-runtime-DK3Fl9T5.js",
+      "resources/js/app.ts",
+      "_ProductCard-DrnHsZu2.js",
+      "_ProductModal-DaSbQ5DC.js"
+    ]
+  },
+  "_TabTostinachos-C3WGjq8-.js": {
+    "file": "assets/TabTostinachos-C3WGjq8-.js",
+    "name": "TabTostinachos",
+    "imports": [
+      "_rolldown-runtime-DK3Fl9T5.js",
+      "resources/js/app.ts",
+      "_ProductCard-DrnHsZu2.js",
+      "_ProductModal-DaSbQ5DC.js"
+    ]
+  },
+  "__plugin-vue_export-helper-BDNMzG2s.js": {
+    "file": "assets/_plugin-vue_export-helper-BDNMzG2s.js",
+    "name": "_plugin-vue_export-helper"
+  },
+  "_fonts-C9MNnjVw.css": {
+    "file": "assets/fonts-C9MNnjVw.css",
+    "src": "_fonts-C9MNnjVw.css"
+  },
+  "_instrument-sans-400-normal-D1W7dsQl.woff": {
+    "file": "assets/instrument-sans-400-normal-D1W7dsQl.woff",
+    "src": "_instrument-sans-400-normal-D1W7dsQl.woff"
+  },
+  "_instrument-sans-400-normal-DRC__1Mx.woff2": {
+    "file": "assets/instrument-sans-400-normal-DRC__1Mx.woff2",
+    "src": "_instrument-sans-400-normal-DRC__1Mx.woff2"
+  },
+  "_instrument-sans-500-normal-Dk9ku72i.woff2": {
+    "file": "assets/instrument-sans-500-normal-Dk9ku72i.woff2",
+    "src": "_instrument-sans-500-normal-Dk9ku72i.woff2"
+  },
+  "_instrument-sans-500-normal-Z6ESRlEs.woff": {
+    "file": "assets/instrument-sans-500-normal-Z6ESRlEs.woff",
+    "src": "_instrument-sans-500-normal-Z6ESRlEs.woff"
+  },
+  "_instrument-sans-600-normal-B7fBEWYG.woff2": {
+    "file": "assets/instrument-sans-600-normal-B7fBEWYG.woff2",
+    "src": "_instrument-sans-600-normal-B7fBEWYG.woff2"
+  },
+  "_instrument-sans-600-normal-B9e8oLYv.woff": {
+    "file": "assets/instrument-sans-600-normal-B9e8oLYv.woff",
+    "src": "_instrument-sans-600-normal-B9e8oLYv.woff"
+  },
+  "_rolldown-runtime-DK3Fl9T5.js": {
+    "file": "assets/rolldown-runtime-DK3Fl9T5.js",
+    "name": "rolldown-runtime"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-600-normal.woff": {
+    "file": "assets/nunito-cyrillic-600-normal-BUjmtIuu.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-600-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-600-normal.woff2": {
+    "file": "assets/nunito-cyrillic-600-normal-DJGQ2h05.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-600-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-800-normal.woff": {
+    "file": "assets/nunito-cyrillic-800-normal-DymMgApb.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-800-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-800-normal.woff2": {
+    "file": "assets/nunito-cyrillic-800-normal-D3igD7Kl.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-800-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-900-normal.woff": {
+    "file": "assets/nunito-cyrillic-900-normal-Dr1fjxoU.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-900-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-900-normal.woff2": {
+    "file": "assets/nunito-cyrillic-900-normal-CWPcV0_V.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-900-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-600-normal.woff": {
+    "file": "assets/nunito-cyrillic-ext-600-normal-vnfu4DTE.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-600-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-600-normal.woff2": {
+    "file": "assets/nunito-cyrillic-ext-600-normal-CWPPjBOD.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-600-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-800-normal.woff": {
+    "file": "assets/nunito-cyrillic-ext-800-normal-pjRatrRO.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-800-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-800-normal.woff2": {
+    "file": "assets/nunito-cyrillic-ext-800-normal-B-cvGohL.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-800-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-900-normal.woff": {
+    "file": "assets/nunito-cyrillic-ext-900-normal-DKFql_-q.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-900-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-900-normal.woff2": {
+    "file": "assets/nunito-cyrillic-ext-900-normal-BLeVovcl.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-cyrillic-ext-900-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-600-normal.woff": {
+    "file": "assets/nunito-latin-600-normal-Cd0eNu1l.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-600-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-600-normal.woff2": {
+    "file": "assets/nunito-latin-600-normal-Br8yIETf.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-600-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff": {
+    "file": "assets/nunito-latin-800-normal-D-J0wlBY.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff2": {
+    "file": "assets/nunito-latin-800-normal-Dz8SOQK_.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-900-normal.woff": {
+    "file": "assets/nunito-latin-900-normal-CVn49sIn.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-900-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-900-normal.woff2": {
+    "file": "assets/nunito-latin-900-normal-BVB1fGs6.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-900-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-ext-600-normal.woff": {
+    "file": "assets/nunito-latin-ext-600-normal-BKUpuB78.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-ext-600-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-ext-600-normal.woff2": {
+    "file": "assets/nunito-latin-ext-600-normal-Dd9Zuxh1.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-ext-600-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-ext-800-normal.woff": {
+    "file": "assets/nunito-latin-ext-800-normal-CDcxIxx8.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-ext-800-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-ext-800-normal.woff2": {
+    "file": "assets/nunito-latin-ext-800-normal-CtU8tJOV.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-ext-800-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-ext-900-normal.woff": {
+    "file": "assets/nunito-latin-ext-900-normal-CTBZd6bf.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-ext-900-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-latin-ext-900-normal.woff2": {
+    "file": "assets/nunito-latin-ext-900-normal-Dllsvgjo.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-latin-ext-900-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-vietnamese-600-normal.woff": {
+    "file": "assets/nunito-vietnamese-600-normal-DO1RqFw5.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-vietnamese-600-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-vietnamese-600-normal.woff2": {
+    "file": "assets/nunito-vietnamese-600-normal-BY8O6Cug.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-vietnamese-600-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-vietnamese-800-normal.woff": {
+    "file": "assets/nunito-vietnamese-800-normal-Dz0hZPb5.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-vietnamese-800-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-vietnamese-800-normal.woff2": {
+    "file": "assets/nunito-vietnamese-800-normal-D_CZYdm9.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-vietnamese-800-normal.woff2"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-vietnamese-900-normal.woff": {
+    "file": "assets/nunito-vietnamese-900-normal-WV2-fBew.woff",
+    "src": "node_modules/@fontsource/nunito/files/nunito-vietnamese-900-normal.woff"
+  },
+  "node_modules/@fontsource/nunito/files/nunito-vietnamese-900-normal.woff2": {
+    "file": "assets/nunito-vietnamese-900-normal-D6LWQAy_.woff2",
+    "src": "node_modules/@fontsource/nunito/files/nunito-vietnamese-900-normal.woff2"
+  },
+  "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff": {
+    "file": "assets/bootstrap-icons-BHUGvtHM.woff",
+    "src": "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff"
+  },
+  "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2": {
+    "file": "assets/bootstrap-icons-DJdhg9lH.woff2",
+    "src": "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2"
+  },
+  "node_modules/workbox-window/build/workbox-window.prod.es5.mjs": {
+    "file": "assets/workbox-window.prod.es5-Bd17z0YL.js",
+    "name": "workbox-window.prod.es5",
+    "src": "node_modules/workbox-window/build/workbox-window.prod.es5.mjs",
+    "isDynamicEntry": true
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-BfHGwj36.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "assets": [
+      "assets/bootstrap-icons-DJdhg9lH.woff2",
+      "assets/bootstrap-icons-BHUGvtHM.woff"
+    ]
+  },
+  "resources/js/app.ts": {
+    "file": "assets/app-CPC7IDq3.js",
+    "name": "app",
+    "src": "resources/js/app.ts",
+    "isEntry": true,
+    "dynamicImports": [
+      "node_modules/workbox-window/build/workbox-window.prod.es5.mjs",
+      "resources/js/pages/Auth/Login.vue",
+      "resources/js/pages/Home/Index.vue",
+      "resources/js/pages/Inventario/Index.vue",
+      "resources/js/pages/Nuevo/Components/NuevoPedido.vue",
+      "_ProductCard-DrnHsZu2.js",
+      "_TabChamoyadas-BRpONN7j.js",
+      "_TabFrappes-BtA7jrYC.js",
+      "_TabRefrescos-BAsDF06e.js",
+      "_TabTostinachos-C3WGjq8-.js",
+      "resources/js/pages/Nuevo/Components/Tabs.vue",
+      "resources/js/pages/Nuevo/Index.vue",
+      "_ProductModal-DaSbQ5DC.js",
+      "resources/js/pages/Pedidos/Index.vue",
+      "resources/js/pages/Pedidos/Modals/PaymentModal.vue",
+      "resources/js/pages/Pedidos/Modals/Ticket.vue",
+      "resources/js/pages/Productos/Index.vue",
+      "resources/js/pages/Reportes/Index.vue",
+      "resources/js/pages/Usuarios/Index.vue",
+      "resources/js/pages/Ventas/Index.vue",
+      "resources/js/pages/Welcome.vue"
+    ],
+    "css": [
+      "assets/app-CGa6FqK7.css"
+    ],
+    "assets": [
+      "assets/bootstrap-icons-DJdhg9lH.woff2",
+      "assets/bootstrap-icons-BHUGvtHM.woff",
+      "assets/nunito-cyrillic-ext-600-normal-CWPPjBOD.woff2",
+      "assets/nunito-cyrillic-ext-600-normal-vnfu4DTE.woff",
+      "assets/nunito-cyrillic-600-normal-DJGQ2h05.woff2",
+      "assets/nunito-cyrillic-600-normal-BUjmtIuu.woff",
+      "assets/nunito-vietnamese-600-normal-BY8O6Cug.woff2",
+      "assets/nunito-vietnamese-600-normal-DO1RqFw5.woff",
+      "assets/nunito-latin-ext-600-normal-Dd9Zuxh1.woff2",
+      "assets/nunito-latin-ext-600-normal-BKUpuB78.woff",
+      "assets/nunito-latin-600-normal-Br8yIETf.woff2",
+      "assets/nunito-latin-600-normal-Cd0eNu1l.woff",
+      "assets/nunito-cyrillic-ext-800-normal-B-cvGohL.woff2",
+      "assets/nunito-cyrillic-ext-800-normal-pjRatrRO.woff",
+      "assets/nunito-cyrillic-800-normal-D3igD7Kl.woff2",
+      "assets/nunito-cyrillic-800-normal-DymMgApb.woff",
+      "assets/nunito-vietnamese-800-normal-D_CZYdm9.woff2",
+      "assets/nunito-vietnamese-800-normal-Dz0hZPb5.woff",
+      "assets/nunito-latin-ext-800-normal-CtU8tJOV.woff2",
+      "assets/nunito-latin-ext-800-normal-CDcxIxx8.woff",
+      "assets/nunito-latin-800-normal-Dz8SOQK_.woff2",
+      "assets/nunito-latin-800-normal-D-J0wlBY.woff",
+      "assets/nunito-cyrillic-ext-900-normal-BLeVovcl.woff2",
+      "assets/nunito-cyrillic-ext-900-normal-DKFql_-q.woff",
+      "assets/nunito-cyrillic-900-normal-CWPcV0_V.woff2",
+      "assets/nunito-cyrillic-900-normal-Dr1fjxoU.woff",
+      "assets/nunito-vietnamese-900-normal-D6LWQAy_.woff2",
+      "assets/nunito-vietnamese-900-normal-WV2-fBew.woff",
+      "assets/nunito-latin-ext-900-normal-Dllsvgjo.woff2",
+      "assets/nunito-latin-ext-900-normal-CTBZd6bf.woff",
+      "assets/nunito-latin-900-normal-BVB1fGs6.woff2",
+      "assets/nunito-latin-900-normal-CVn49sIn.woff"
+    ]
+  },
+  "resources/js/pages/Auth/Login.vue": {
+    "file": "assets/Login-DcD8Qqrz.js",
+    "name": "Login",
+    "src": "resources/js/pages/Auth/Login.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "__plugin-vue_export-helper-BDNMzG2s.js",
+      "_BaseIcon-Bkfwt4yO.js",
+      "_BaseButton-NXBlOcBj.js",
+      "_BaseInput-BtWxQCTH.js"
+    ]
+  },
+  "resources/js/pages/Home/Index.vue": {
+    "file": "assets/Index-nqJssVFF.js",
+    "name": "Index",
+    "src": "resources/js/pages/Home/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_AppLayout-0tvxoTDP.js",
+      "_BaseCard-BAoX0nmJ.js",
+      "_BaseButton-NXBlOcBj.js",
+      "_BaseIcon-Bkfwt4yO.js"
+    ]
+  },
+  "resources/js/pages/Inventario/Index.vue": {
+    "file": "assets/Index-B740Ai9b.js",
+    "name": "Index",
+    "src": "resources/js/pages/Inventario/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_AppLayout-0tvxoTDP.js",
+      "_BaseCard-BAoX0nmJ.js",
+      "_BaseButton-NXBlOcBj.js",
+      "_BaseInput-BtWxQCTH.js",
+      "_BaseModal-BoTGXG8r.js"
+    ]
+  },
+  "resources/js/pages/Nuevo/Components/NuevoPedido.vue": {
+    "file": "assets/NuevoPedido-DbbMcpcV.js",
+    "name": "NuevoPedido",
+    "src": "resources/js/pages/Nuevo/Components/NuevoPedido.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_TabTostinachos-C3WGjq8-.js",
+      "_TabFrappes-BtA7jrYC.js",
+      "_TabChamoyadas-BRpONN7j.js",
+      "_TabRefrescos-BAsDF06e.js",
+      "_BaseButton-NXBlOcBj.js",
+      "_ProductModal-DaSbQ5DC.js",
+      "_BaseModal-BoTGXG8r.js",
+      "_BaseIcon-Bkfwt4yO.js"
+    ]
+  },
+  "resources/js/pages/Nuevo/Components/Tabs.vue": {
+    "file": "assets/Tabs-B9j0tfgd.js",
+    "name": "Tabs",
+    "src": "resources/js/pages/Nuevo/Components/Tabs.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_TabTostinachos-C3WGjq8-.js",
+      "_TabFrappes-BtA7jrYC.js",
+      "_TabChamoyadas-BRpONN7j.js",
+      "_TabRefrescos-BAsDF06e.js"
+    ]
+  },
+  "resources/js/pages/Nuevo/Index.vue": {
+    "file": "assets/Index-CDcU-ULk.js",
+    "name": "Index",
+    "src": "resources/js/pages/Nuevo/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_AppLayout-0tvxoTDP.js",
+      "resources/js/pages/Nuevo/Components/NuevoPedido.vue",
+      "_BaseIcon-Bkfwt4yO.js"
+    ]
+  },
+  "resources/js/pages/Pedidos/Index.vue": {
+    "file": "assets/Index-BlmL7hVL.js",
+    "name": "Index",
+    "src": "resources/js/pages/Pedidos/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_AppLayout-0tvxoTDP.js",
+      "_BaseCard-BAoX0nmJ.js",
+      "_BaseButton-NXBlOcBj.js",
+      "_BaseModal-BoTGXG8r.js",
+      "resources/js/pages/Pedidos/Modals/PaymentModal.vue",
+      "resources/js/pages/Pedidos/Modals/Ticket.vue"
+    ]
+  },
+  "resources/js/pages/Pedidos/Modals/PaymentModal.vue": {
+    "file": "assets/PaymentModal-DvRVhYOa.js",
+    "name": "PaymentModal",
+    "src": "resources/js/pages/Pedidos/Modals/PaymentModal.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_BaseModal-BoTGXG8r.js",
+      "_BaseButton-NXBlOcBj.js",
+      "_BaseInput-BtWxQCTH.js"
+    ]
+  },
+  "resources/js/pages/Pedidos/Modals/Ticket.vue": {
+    "file": "assets/Ticket-kHytaf7F.js",
+    "name": "Ticket",
+    "src": "resources/js/pages/Pedidos/Modals/Ticket.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_BaseModal-BoTGXG8r.js",
+      "_BaseButton-NXBlOcBj.js",
+      "__plugin-vue_export-helper-BDNMzG2s.js"
+    ],
+    "css": [
+      "assets/Ticket-CRMfypdQ.css"
+    ]
+  },
+  "resources/js/pages/Productos/Index.vue": {
+    "file": "assets/Index-C0OkRDbm.js",
+    "name": "Index",
+    "src": "resources/js/pages/Productos/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_AppLayout-0tvxoTDP.js",
+      "_BaseCard-BAoX0nmJ.js",
+      "_BaseButton-NXBlOcBj.js",
+      "_BaseInput-BtWxQCTH.js",
+      "_BaseModal-BoTGXG8r.js",
+      "_CategoryTile-BOrSV0VR.js",
+      "_BaseIcon-Bkfwt4yO.js"
+    ]
+  },
+  "resources/js/pages/Reportes/Index.vue": {
+    "file": "assets/Index-jFDdu4ia.js",
+    "name": "Index",
+    "src": "resources/js/pages/Reportes/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_AppLayout-0tvxoTDP.js",
+      "_BaseCard-BAoX0nmJ.js",
+      "_BaseButton-NXBlOcBj.js"
+    ]
+  },
+  "resources/js/pages/Usuarios/Index.vue": {
+    "file": "assets/Index-DEYjZjoU.js",
+    "name": "Index",
+    "src": "resources/js/pages/Usuarios/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_AppLayout-0tvxoTDP.js",
+      "_BaseCard-BAoX0nmJ.js",
+      "_BaseButton-NXBlOcBj.js",
+      "_BaseInput-BtWxQCTH.js",
+      "_BaseIcon-Bkfwt4yO.js"
+    ]
+  },
+  "resources/js/pages/Ventas/Index.vue": {
+    "file": "assets/Index-DWFFqR5i.js",
+    "name": "Index",
+    "src": "resources/js/pages/Ventas/Index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_AppLayout-0tvxoTDP.js",
+      "_BaseCard-BAoX0nmJ.js",
+      "_BaseButton-NXBlOcBj.js",
+      "resources/js/pages/Pedidos/Modals/Ticket.vue"
+    ]
+  },
+  "resources/js/pages/Welcome.vue": {
+    "file": "assets/Welcome-CnTg3Ynn.js",
+    "name": "Welcome",
+    "src": "resources/js/pages/Welcome.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts"
+    ]
+  }
+}
